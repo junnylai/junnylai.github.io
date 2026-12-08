@@ -58,7 +58,8 @@ const notch = '<svg class="notch" aria-hidden="true"><path/></svg>';
 const nav = `<header class="nav" data-nav-theme="dark">
   <a class="logo" href="#top" aria-label="STUDIO|BD, back to top">${logo}</a>
   <div class="nav__right">
-    <a class="pill pill--signal" href="mailto:${site.email}">Enquiries</a>
+    <a class="pill pill--light" href="${site.academyUrl}?from=portfolio" target="_blank" rel="noopener">Academy ${icon.out}</a>
+    <a class="pill pill--signal" href="${site.academyUrl}/?view=studio&amp;from=portfolio" target="_blank" rel="noopener">Enquiries</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Open menu</span><i></i><i></i></button>
   </div>
 </header>
@@ -71,6 +72,7 @@ const nav = `<header class="nav" data-nav-theme="dark">
     <a href="#light"><span class="mix__s">Light</span></a>
     <a href="#faces"><span class="mix__f">Faces</span></a>
     <a href="#contact"><span class="mix__s">Contact</span></a>
+    <a href="${site.academyUrl}?from=portfolio" target="_blank" rel="noopener"><span class="mix__f">BD AIGC Academy</span></a>
   </nav>
   <p class="menu__foot"><a href="mailto:${site.email}">${site.email}</a><span>${esc(site.handle)}</span></p>
 </div>`;
@@ -242,11 +244,11 @@ const footer = `<footer class="foot" id="contact" data-nav="dark">
     <div class="foot__head">${mix('Always rendering', 'the next one.')}</div>
     <div class="foot__cols">
       <div class="foot__col"><p class="foot__label">Sections</p><ul><li><a href="#websites">Websites</a></li><li><a href="#social">Social</a></li><li><a href="#films">Films</a></li><li><a href="#collection">Collection</a></li><li><a href="#faces">Faces</a></li></ul></div>
-      <div class="foot__col foot__col--r"><p class="foot__label">Contact</p><ul><li><a href="mailto:${site.email}">Email</a></li><li><span>${esc(site.handle)}</span></li><li><a href="#top" data-top>Back to top</a></li></ul></div>
+      <div class="foot__col foot__col--r"><p class="foot__label">Contact</p><ul><li><a href="${site.academyUrl}?from=portfolio" target="_blank" rel="noopener">BD AIGC Academy</a></li><li><a href="${site.academyUrl}/?view=upscale&amp;from=portfolio" target="_blank" rel="noopener">AI HD Upscaler</a></li><li><a href="mailto:${site.email}">Email</a></li><li><span>${esc(site.handle)}</span></li><li><a href="#top" data-top>Back to top</a></li></ul></div>
     </div>
     <div class="foot__marquee" aria-hidden="true"><div class="foot__track">${[...brands, ...brands].map((b, i) => `<span class="${i % 2 ? 'mix__f' : 'mix__s'}">${b}</span>`).join('')}</div></div>
     <div class="foot__portrait">${img('cut/bd-profile', { alt: 'BD in profile', sizes: '40vw' })}</div>
-    <a class="pill pill--signal foot__cta" href="mailto:${site.email}">Business enquiries ${icon.out}</a>
+    <a class="pill pill--signal foot__cta" href="${site.academyUrl}/?view=studio&amp;from=portfolio" target="_blank" rel="noopener">Business enquiries ${icon.out}</a>
   </div>
   <div class="foot__base"><p>© 2026 ${logo}. Every image and film on this site was made with generative AI.</p><p><a href="mailto:${site.email}">${site.email}</a></p></div>
 </footer>`;

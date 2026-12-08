@@ -5,7 +5,8 @@
 
 export const site = {
   name: 'STUDIO|BD',
-  url: 'https://junnylai.github.io',
+  url: 'https://bdaigc.com',
+  academyUrl: 'https://academy.bdaigc.com',
   email: 'lai15914091693@gmail.com',
   handle: '@爆蛋BD',
   description: 'STUDIO|BD makes AI-native brand content: campaign imagery, product films, digital humans and brand websites.',
